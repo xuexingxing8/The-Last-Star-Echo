@@ -2,15 +2,44 @@
 
 操控失忆机器人 L-07，在废弃天文台重放旧日操作、改接当下线路，让自己的维修也成为回声，最终选择广播记忆或守望明天。
 
-三关二维叙事解谜游戏，Windows 键鼠游玩，中文文本。
+三关二维叙事解谜游戏 · Windows 电脑版 · 中文文本 · 键鼠操作
 
-## 下载与运行
+## 下载游戏
 
-在本仓库 [Releases](https://github.com/xuexingxing8/The-Last-Star-Echo/releases) 下载 The-Last-Star-Echo-Windows.zip，完整解压后运行 ECHO.exe。无需安装 Unity。
+**[下载 Windows 游戏包（约 56 MB）](https://github.com/xuexingxing8/The-Last-Star-Echo/releases/download/v1.0.0/The-Last-Star-Echo-Windows.zip)**
 
-下方完整攻略包含剧情及结局剧透。
+[查看 v1.0.0 发布页面](https://github.com/xuexingxing8/The-Last-Star-Echo/releases/tag/v1.0.0)
 
-## 通关攻略
+1. 下载 `The-Last-Star-Echo-Windows.zip`。
+2. 将压缩包**完整解压**到可写的文件夹。
+3. 打开解压后的文件夹，双击 `ECHO.exe` 开始游戏。无需安装 Unity。
+4. 保留 `ECHO_Data`、`UnityPlayer.dll`、`MonoBleedingEdge` 等全部配套文件。
+
+请下载上述游戏包。GitHub 自动提供的 “Source code (zip / tar.gz)” 是仓库内容的压缩包，不是游戏运行包。
+
+## 操作速查
+
+| 操作 | 按键 |
+| --- | --- |
+| 移动 | W、A、S、D |
+| 维修、读取与提交 | 靠近设备按 E |
+| 查看设备状态 | 靠近设备按 F |
+| 推进对白 | E、空格或鼠标左键 |
+| 切换线路／接通审计通路 | Q |
+| 发起操作复现 | R |
+| 第二关失败复位 | 按住 T 约 1 秒 |
+| 暂停、保存并退出 | Esc |
+
+第一关巡检回声自动运行。人物对白手动推进，阅读期间暂停移动、机关操作与回声计时。
+
+## 完整攻略
+
+下方包含三关解法、剧情和两个结局的剧透，卡关时可展开查阅。
+
+<details>
+<summary><strong>展开完整通关攻略（含双结局）</strong></summary>
+
+## 三关通关流程
 
 ### 一、启动与基本操作
 
@@ -205,7 +234,7 @@
 
 系统会读取第一关保存的独立维修记录。
 
-如果提示没有匹配记录，应从正常游戏流程完成第一关维修后再进入；直接打开第三关测试场景可能缺少该记录。
+如果提示没有匹配记录，请确认当前存档已正常完成第一关的亲手维修步骤。
 
 #### 第二步：接通审计通路
 
@@ -378,3 +407,5 @@ F 用于设备状态或可选调查；终端主线读取通常使用 E。
 #### 对话时人物不能移动
 
 这是正常的阅读暂停。读完对白后恢复移动和机关操作。
+
+</details>
